@@ -4986,6 +4986,15 @@
     "city_jp": ""
   },
   {
+    "iata_code": "PUR",
+    "name": "Parai(Puerto Rico) Airport",
+    "municipality": "Parai, Santa Cruz",
+    "iso_country": "BO",
+    "country_jp": "ボリビア",
+    "state_jp": "",
+    "city_jp": ""
+  },
+  {
     "iata_code": "BVL",
     "name": "Baures Airport",
     "municipality": "Baures",
@@ -6516,6 +6525,24 @@
     "city_jp": ""
   },
   {
+    "iata_code": "HET",
+    "name": "Hohhot Shengle International Airport",
+    "municipality": "Hohhot",
+    "iso_country": "CN",
+    "country_jp": "中国",
+    "state_jp": "",
+    "city_jp": ""
+  },
+  {
+    "iata_code": "ZZH",
+    "name": "Zaozhuang Yiyun Airport",
+    "municipality": "Zaozhuang",
+    "iso_country": "CN",
+    "country_jp": "中国",
+    "state_jp": "",
+    "city_jp": ""
+  },
+  {
     "iata_code": "ZAT",
     "name": "Zhaotong Zhaoyang Airport",
     "municipality": "Zhaotong",
@@ -7203,6 +7230,15 @@
     "iata_code": "YCW",
     "name": "Chilliwack Airport",
     "municipality": "Chilliwack",
+    "iso_country": "CA",
+    "country_jp": "カナダ",
+    "state_jp": "",
+    "city_jp": ""
+  },
+  {
+    "iata_code": "YCX",
+    "name": "CFB Gagetown Heliport",
+    "municipality": "Oromocto",
     "iso_country": "CA",
     "country_jp": "カナダ",
     "state_jp": "",
@@ -9451,7 +9487,7 @@
   },
   {
     "iata_code": "YYF",
-    "name": "Penticton Airport",
+    "name": "Penticton Regional Airport",
     "municipality": "Penticton",
     "iso_country": "CA",
     "country_jp": "カナダ",
@@ -13016,7 +13052,7 @@
   {
     "iata_code": "NQY",
     "name": "Cornwall Airport Newquay",
-    "municipality": "Newquay",
+    "municipality": "Newquay, Cornwall",
     "iso_country": "GB",
     "country_jp": "イギリス",
     "state_jp": "",
@@ -13331,7 +13367,7 @@
   {
     "iata_code": "BEB",
     "name": "Benbecula Airport",
-    "municipality": "Balivanich",
+    "municipality": "Balivanich, Eilean Siar",
     "iso_country": "GB",
     "country_jp": "イギリス",
     "state_jp": "",
@@ -13358,7 +13394,7 @@
   {
     "iata_code": "BRR",
     "name": "Barra Airport",
-    "municipality": "Eoligarry",
+    "municipality": "Eoligarry, Eilean Siar",
     "iso_country": "GB",
     "country_jp": "イギリス",
     "state_jp": "",
@@ -26839,7 +26875,7 @@
   },
   {
     "iata_code": "COS",
-    "name": "City of Colorado Springs Municipal Airport",
+    "name": "Colorado Springs Airport",
     "municipality": "Colorado Springs",
     "iso_country": "US",
     "country_jp": "アメリカ",
@@ -54442,7 +54478,7 @@
   },
   {
     "iata_code": "CJJ",
-    "name": "Cheongju International Airport/Cheongju Air Base (K-59/G-513)",
+    "name": "Cheongju International Airport",
     "municipality": "Cheongju",
     "iso_country": "KR",
     "country_jp": "大韓民国",
@@ -60291,15 +60327,6 @@
     "city_jp": ""
   },
   {
-    "iata_code": "PUR",
-    "name": "Puerto Rico Airport",
-    "municipality": "Puerto Rico/Manuripi",
-    "iso_country": "BO",
-    "country_jp": "ボリビア",
-    "state_jp": "",
-    "city_jp": ""
-  },
-  {
     "iata_code": "PSZ",
     "name": "Capitán Av. Salvador Ogaya G. airport",
     "municipality": "Puerto Suárez",
@@ -60715,7 +60742,7 @@
   },
   {
     "iata_code": "DTI",
-    "name": "Diamantina Airport",
+    "name": "Juscelino Kubitschek Airport",
     "municipality": "Diamantina",
     "iso_country": "BR",
     "country_jp": "ブラジル",
@@ -60724,7 +60751,7 @@
   },
   {
     "iata_code": "DIQ",
-    "name": "Brigadeiro Cabral Airport",
+    "name": "Brigadeiro Antônio Cabral Airport",
     "municipality": "Divinópolis",
     "iso_country": "BR",
     "country_jp": "ブラジル",
@@ -75808,8 +75835,8 @@
   },
   {
     "iata_code": "OOD",
-    "name": "Koodaideri Mine Airport",
-    "municipality": "Koodaideri Mine",
+    "name": "Gudai Darri Mine Airport",
+    "municipality": "Gudai Darri Mine",
     "iso_country": "AU",
     "country_jp": "オーストラリア",
     "state_jp": "",
@@ -78870,15 +78897,6 @@
     "iata_code": "HDG",
     "name": "Handan Airport",
     "municipality": "Handan",
-    "iso_country": "CN",
-    "country_jp": "中国",
-    "state_jp": "",
-    "city_jp": ""
-  },
-  {
-    "iata_code": "HET",
-    "name": "Hohhot Baita International Airport",
-    "municipality": "Hohhot",
     "iso_country": "CN",
     "country_jp": "中国",
     "state_jp": "",
