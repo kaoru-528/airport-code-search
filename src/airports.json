@@ -3204,15 +3204,6 @@
     "city_jp": ""
   },
   {
-    "iata_code": "WLU",
-    "name": "Walluanda Airport",
-    "municipality": "Puri",
-    "iso_country": "PG",
-    "country_jp": "パプアニューギニア",
-    "state_jp": "",
-    "city_jp": ""
-  },
-  {
     "iata_code": "POM",
     "name": "Port Moresby Jacksons International Airport",
     "municipality": "Port Moresby",
@@ -6057,6 +6048,15 @@
     "city_jp": ""
   },
   {
+    "iata_code": "FEK",
+    "name": "Ferkessédougou Airport [CLOSED]",
+    "municipality": "Ferkessédougou",
+    "iso_country": "CI",
+    "country_jp": "コートジボワール",
+    "state_jp": "",
+    "city_jp": ""
+  },
+  {
     "iata_code": "LRQ",
     "name": "Laurie River Airport",
     "municipality": "Laurie River",
@@ -6591,6 +6591,15 @@
     "iata_code": "BFY",
     "name": "Bengbu Tenghu Airport",
     "municipality": "Bengbu",
+    "iso_country": "CN",
+    "country_jp": "中国",
+    "state_jp": "",
+    "city_jp": ""
+  },
+  {
+    "iata_code": "LTJ",
+    "name": "Bayingolin Luntai Airport",
+    "municipality": "Luntai, Bayingolin",
     "iso_country": "CN",
     "country_jp": "中国",
     "state_jp": "",
@@ -12890,7 +12899,7 @@
   {
     "iata_code": "OBN",
     "name": "Oban Airport",
-    "municipality": "North Connel",
+    "municipality": "North Connel, Argyll and Bute",
     "iso_country": "GB",
     "country_jp": "イギリス",
     "state_jp": "",
@@ -14167,7 +14176,7 @@
   },
   {
     "iata_code": "OSL",
-    "name": "Oslo-Gardermoen International Airport",
+    "name": "Oslo Airport",
     "municipality": "Oslo (Gardermoen)",
     "iso_country": "NO",
     "country_jp": "ノルウェー",
@@ -19161,15 +19170,6 @@
     "city_jp": ""
   },
   {
-    "iata_code": "OHI",
-    "name": "Oshakati Airport",
-    "municipality": "Oshakati",
-    "iso_country": "NA",
-    "country_jp": "ナミビア",
-    "state_jp": "",
-    "city_jp": ""
-  },
-  {
     "iata_code": "OTJ",
     "name": "Otjiwarongo Airport",
     "municipality": "Otjiwarongo",
@@ -20163,6 +20163,15 @@
     "iata_code": "JJU",
     "name": "Qaqortoq Airport",
     "municipality": "Qaqortoq",
+    "iso_country": "GL",
+    "country_jp": "グリーンランド",
+    "state_jp": "",
+    "city_jp": ""
+  },
+  {
+    "iata_code": "XXX",
+    "name": "North Pole Santa Airport",
+    "municipality": "North Pole",
     "iso_country": "GL",
     "country_jp": "グリーンランド",
     "state_jp": "",
@@ -21313,7 +21322,7 @@
   },
   {
     "iata_code": "EGL",
-    "name": "Negele Airport",
+    "name": "Negele Borena Geda Airport",
     "municipality": "Negele Borana",
     "iso_country": "ET",
     "country_jp": "エチオピア",
@@ -33960,15 +33969,6 @@
     "iata_code": "ODT",
     "name": "Odessa Schlemeyer Field",
     "municipality": "Odessa",
-    "iso_country": "US",
-    "country_jp": "アメリカ",
-    "state_jp": "",
-    "city_jp": ""
-  },
-  {
-    "iata_code": "OEA",
-    "name": "O'Neal Airport",
-    "municipality": "Lawrenceville",
     "iso_country": "US",
     "country_jp": "アメリカ",
     "state_jp": "",
@@ -48006,15 +48006,6 @@
     "city_jp": ""
   },
   {
-    "iata_code": "OAM",
-    "name": "Oamaru Airport",
-    "municipality": "",
-    "iso_country": "NZ",
-    "country_jp": "ニュージーランド",
-    "state_jp": "",
-    "city_jp": ""
-  },
-  {
     "iata_code": "PMR",
     "name": "Palmerston North Airport",
     "municipality": "Palmerston North",
@@ -52740,9 +52731,54 @@
     "city_jp": ""
   },
   {
+    "iata_code": "KTK",
+    "name": "Kunua Airport [CLOSED]",
+    "municipality": "Kunua",
+    "iso_country": "PG",
+    "country_jp": "パプアニューギニア",
+    "state_jp": "",
+    "city_jp": ""
+  },
+  {
     "iata_code": "KSG",
     "name": "Kisengam Airport [CLOSED]",
     "municipality": "Kisenden",
+    "iso_country": "PG",
+    "country_jp": "パプアニューギニア",
+    "state_jp": "",
+    "city_jp": ""
+  },
+  {
+    "iata_code": "USO",
+    "name": "Usino Airport [CLOSED]",
+    "municipality": "Usino",
+    "iso_country": "PG",
+    "country_jp": "パプアニューギニア",
+    "state_jp": "",
+    "city_jp": ""
+  },
+  {
+    "iata_code": "GRH",
+    "name": "Garuahi Airport [CLOSED]",
+    "municipality": "Garuahi",
+    "iso_country": "PG",
+    "country_jp": "パプアニューギニア",
+    "state_jp": "",
+    "city_jp": ""
+  },
+  {
+    "iata_code": "ABW",
+    "name": "Abau Airport [CLOSED]",
+    "municipality": "Abau",
+    "iso_country": "PG",
+    "country_jp": "パプアニューギニア",
+    "state_jp": "",
+    "city_jp": ""
+  },
+  {
+    "iata_code": "LHP",
+    "name": "Lehu Airport [CLOSED]",
+    "municipality": "Lehu",
     "iso_country": "PG",
     "country_jp": "パプアニューギニア",
     "state_jp": "",
@@ -55935,15 +55971,6 @@
     "city_jp": ""
   },
   {
-    "iata_code": "OLN",
-    "name": "Lago Musters Airport",
-    "municipality": "Sarmiento",
-    "iso_country": "AR",
-    "country_jp": "アルゼンチン",
-    "state_jp": "",
-    "city_jp": ""
-  },
-  {
     "iata_code": "OES",
     "name": "Antoine de Saint Exupéry Airport",
     "municipality": "San Antonio Oeste",
@@ -56377,7 +56404,7 @@
   },
   {
     "iata_code": "BJP",
-    "name": "Estadual Arthur Siqueira Airport",
+    "name": "Arthur Siqueira State Airport",
     "municipality": "Bragança Paulista",
     "iso_country": "BR",
     "country_jp": "ブラジル",
@@ -56558,7 +56585,7 @@
   {
     "iata_code": "CXJ",
     "name": "Hugo Cantergiani Regional Airport",
-    "municipality": "Caxias Do Sul",
+    "municipality": "Caxias do Sul",
     "iso_country": "BR",
     "country_jp": "ブラジル",
     "state_jp": "",
@@ -57447,6 +57474,15 @@
     "city_jp": ""
   },
   {
+    "iata_code": "OBI",
+    "name": "Óbidos/Tiriós Airport",
+    "municipality": "Aldeia Tiriós",
+    "iso_country": "BR",
+    "country_jp": "ブラジル",
+    "state_jp": "",
+    "city_jp": ""
+  },
+  {
     "iata_code": "TBT",
     "name": "Tabatinga International Airport",
     "municipality": "Tabatinga",
@@ -58231,7 +58267,7 @@
   },
   {
     "iata_code": "OCC",
-    "name": "Francisco De Orellana Airport",
+    "name": "Francisco de Orellana Airport",
     "municipality": "Coca",
     "iso_country": "EC",
     "country_jp": "エクアドル",
@@ -61131,15 +61167,6 @@
     "iata_code": "TXF",
     "name": "9 de Maio - Teixeira de Freitas Airport",
     "municipality": "Teixeira de Freitas",
-    "iso_country": "BR",
-    "country_jp": "ブラジル",
-    "state_jp": "",
-    "city_jp": ""
-  },
-  {
-    "iata_code": "OBI",
-    "name": "Óbidos Municipal Airport",
-    "municipality": "Óbidos",
     "iso_country": "BR",
     "country_jp": "ブラジル",
     "state_jp": "",
@@ -66691,7 +66718,7 @@
   },
   {
     "iata_code": "TVT",
-    "name": "Tashkent-Khumo International Airport",
+    "name": "Tashkent-Humo International Airport",
     "municipality": "Tashkent",
     "iso_country": "UZ",
     "country_jp": "ウズベキスタン",
@@ -73332,6 +73359,15 @@
     "city_jp": ""
   },
   {
+    "iata_code": "XYI",
+    "name": "Sansha Yongxing Airport",
+    "municipality": "Woody Island",
+    "iso_country": "XP",
+    "country_jp": "",
+    "state_jp": "",
+    "city_jp": ""
+  },
+  {
     "iata_code": "XRQ",
     "name": "New Barag Right Banner Baogede Airport",
     "municipality": "New Barag Right Banner",
@@ -73720,8 +73756,8 @@
   },
   {
     "iata_code": "OCM",
-    "name": "Boolgeeda",
-    "municipality": "",
+    "name": "Boolgeeda Airport",
+    "municipality": "Brockman 4 mine",
     "iso_country": "AU",
     "country_jp": "オーストラリア",
     "state_jp": "",
